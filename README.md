@@ -1,11 +1,12 @@
 # Anonymizer / Анонимайзер
 
-Hide faces and private details in photos, screenshots, PDFs and text on iPhone, iPad and Mac. Processing takes place on your device.
+Free on-device redaction for iPhone, iPad and Mac. Hide faces, pixelate photos, black out a phone number in a screenshot or remove private details from PDFs. Use labels to anonymize text before sharing it with an AI assistant.
 
-Закрывайте лица и личные данные на фотографиях, скриншотах, в PDF и тексте на iPhone, iPad и Mac. Обработка выполняется на устройстве.
+Бесплатное приложение для iPhone, iPad и Mac. Замажьте лицо на фото, скройте номер на скриншоте, закройте личные данные в PDF или обезличьте текст перед отправкой в чат с ИИ. Файлы обрабатываются на устройстве.
 
 | English | Русский |
 | --- | --- |
+| [How it works](https://artemleonich.github.io/anonymizer-support/) | [Как это работает](https://artemleonich.github.io/anonymizer-support/ru/) |
 | [Support](SUPPORT.md#english) | [Поддержка](SUPPORT.md#русский) |
 | [Privacy policy](PRIVACY.md#english) | [Политика конфиденциальности](PRIVACY.md#русский) |
 
