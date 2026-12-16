@@ -1,15 +1,11 @@
 # Anonymizer / Анонимайзер
 
-Free on-device redaction for iPhone, iPad and Mac. Hide faces, pixelate photos, black out a phone number in a screenshot or remove private details from PDFs. Use labels to anonymize text before sharing it with an AI assistant.
+Anonymizer helps you cover faces, names and contact details on your iPhone, iPad or Mac. Files are processed on your device. All tools are free.
 
-Бесплатное приложение для iPhone, iPad и Mac. Замажьте лицо на фото, скройте номер на скриншоте, закройте личные данные в PDF или обезличьте текст перед отправкой в чат с ИИ. Файлы обрабатываются на устройстве.
+Анонимайзер помогает закрыть лица, имена и контакты перед отправкой. Файлы обрабатываются на вашем iPhone, iPad или Mac. Все инструменты бесплатны.
 
-| English | Русский |
-| --- | --- |
-| [How it works](https://artemleonich.github.io/anonymizer-support/) | [Как это работает](https://artemleonich.github.io/anonymizer-support/ru/) |
-| [Support](SUPPORT.md#english) | [Поддержка](SUPPORT.md#русский) |
-| [Privacy policy](PRIVACY.md#english) | [Политика конфиденциальности](PRIVACY.md#русский) |
+[Deutsch](https://artemleonich.github.io/anonymizer-support/de/) · [English (UK)](https://artemleonich.github.io/anonymizer-support/en-gb/) · [English (US)](https://artemleonich.github.io/anonymizer-support/) · [Español (México)](https://artemleonich.github.io/anonymizer-support/es-mx/) · [Français](https://artemleonich.github.io/anonymizer-support/fr/) · [日本語](https://artemleonich.github.io/anonymizer-support/ja/) · [한국어](https://artemleonich.github.io/anonymizer-support/ko/) · [Português (Brasil)](https://artemleonich.github.io/anonymizer-support/pt-br/) · [Русский](https://artemleonich.github.io/anonymizer-support/ru/) · [简体中文](https://artemleonich.github.io/anonymizer-support/zh-hans/)
+
+[Help / Поддержка](SUPPORT.md) · [Privacy / Конфиденциальность](PRIVACY.md)
 
 [potash.sapling_67@icloud.com](mailto:potash.sapling_67@icloud.com)
-
-Please leave out private files, dictionaries and passwords. Не присылайте личные документы, словари и пароли.

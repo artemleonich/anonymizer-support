@@ -1,9 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://artemleonich.github.io/anonymizer-support/</loc></url>
-  <url><loc>https://artemleonich.github.io/anonymizer-support/support.html</loc></url>
-  <url><loc>https://artemleonich.github.io/anonymizer-support/privacy.html</loc></url>
-  <url><loc>https://artemleonich.github.io/anonymizer-support/ru/</loc></url>
-  <url><loc>https://artemleonich.github.io/anonymizer-support/ru/support.html</loc></url>
-  <url><loc>https://artemleonich.github.io/anonymizer-support/ru/privacy.html</loc></url>
+<url><loc>https://artemleonich.github.io/anonymizer-support/de/</loc></url>
+<url><loc>https://artemleonich.github.io/anonymizer-support/de/support.html</loc></url>
+<url><loc>https://artemleonich.github.io/anonymizer-support/de/privacy.html</loc></url>
+<url><loc>https://artemleonich.github.io/anonymizer-support/en-gb/</loc></url>
+<url><loc>https://artemleonich.github.io/anonymizer-support/en-gb/support.html</loc></url>
+<url><loc>https://artemleonich.github.io/anonymizer-support/en-gb/privacy.html</loc></url>
+<url><loc>https://artemleonich.github.io/anonymizer-support/</loc></url>
+<url><loc>https://artemleonich.github.io/anonymizer-support/support.html</loc></url>
+<url><loc>https://artemleonich.github.io/anonymizer-support/privacy.html</loc></url>
+<url><loc>https://artemleonich.github.io/anonymizer-support/es-mx/</loc></url>
+<url><loc>https://artemleonich.github.io/anonymizer-support/es-mx/support.html</loc></url>
+<url><loc>https://artemleonich.github.io/anonymizer-support/es-mx/privacy.html</loc></url>
+<url><loc>https://artemleonich.github.io/anonymizer-support/fr/</loc></url>
+<url><loc>https://artemleonich.github.io/anonymizer-support/fr/support.html</loc></url>
+<url><loc>https://artemleonich.github.io/anonymizer-support/fr/privacy.html</loc></url>
+<url><loc>https://artemleonich.github.io/anonymizer-support/ja/</loc></url>
+<url><loc>https://artemleonich.github.io/anonymizer-support/ja/support.html</loc></url>
+<url><loc>https://artemleonich.github.io/anonymizer-support/ja/privacy.html</loc></url>
+<url><loc>https://artemleonich.github.io/anonymizer-support/ko/</loc></url>
+<url><loc>https://artemleonich.github.io/anonymizer-support/ko/support.html</loc></url>
+<url><loc>https://artemleonich.github.io/anonymizer-support/ko/privacy.html</loc></url>
+<url><loc>https://artemleonich.github.io/anonymizer-support/pt-br/</loc></url>
+<url><loc>https://artemleonich.github.io/anonymizer-support/pt-br/support.html</loc></url>
+<url><loc>https://artemleonich.github.io/anonymizer-support/pt-br/privacy.html</loc></url>
+<url><loc>https://artemleonich.github.io/anonymizer-support/ru/</loc></url>
+<url><loc>https://artemleonich.github.io/anonymizer-support/ru/support.html</loc></url>
+<url><loc>https://artemleonich.github.io/anonymizer-support/ru/privacy.html</loc></url>
+<url><loc>https://artemleonich.github.io/anonymizer-support/zh-hans/</loc></url>
+<url><loc>https://artemleonich.github.io/anonymizer-support/zh-hans/support.html</loc></url>
+<url><loc>https://artemleonich.github.io/anonymizer-support/zh-hans/privacy.html</loc></url>
 </urlset>

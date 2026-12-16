@@ -2,6 +2,8 @@
 
 [English](#english) · [Русский](#русский) · [Support / Поддержка](SUPPORT.md)
 
+[Deutsch](https://artemleonich.github.io/anonymizer-support/de/privacy.html) · [English (UK)](https://artemleonich.github.io/anonymizer-support/en-gb/privacy.html) · [English (US)](https://artemleonich.github.io/anonymizer-support/privacy.html) · [Español (México)](https://artemleonich.github.io/anonymizer-support/es-mx/privacy.html) · [Français](https://artemleonich.github.io/anonymizer-support/fr/privacy.html) · [日本語](https://artemleonich.github.io/anonymizer-support/ja/privacy.html) · [한국어](https://artemleonich.github.io/anonymizer-support/ko/privacy.html) · [Português (Brasil)](https://artemleonich.github.io/anonymizer-support/pt-br/privacy.html) · [Русский](https://artemleonich.github.io/anonymizer-support/ru/privacy.html) · [简体中文](https://artemleonich.github.io/anonymizer-support/zh-hans/privacy.html)
+
 ## English
 
 Effective December 12, 2026. Version 1.0 for iPhone, iPad and Mac.
@@ -14,11 +16,13 @@ The app uses Apple Vision for text recognition and face detection, and Apple Nat
 
 ### Storage and deletion
 
-The dictionary contains original values, labels and rules. It stays in the current window until you clear the session, replace the dictionary or close the window. The operating system may end a session. If you choose to save a dictionary, the app creates a password-protected encrypted file. The developer does not receive the password and cannot recover it.
+The Replacements tab lists original values, labels and rules. These stay in the current window until you clear the session, load other replacements or close the window. The operating system may end a session. If you save your replacements, the app creates a password-protected encrypted file. The developer does not receive the password and cannot recover it.
 
-To remove the session, choose **Dictionary → Clear session** or close the window. To remove saved copies and dictionaries, delete them from the folder or library where you saved them, including recently deleted items if applicable. Clearing a session does not delete exported files.
+To remove the session, choose **Replacements → Clear session** or close the window. To remove saved copies and replacement files, delete them from the folder or library where you saved them, including recently deleted items if applicable. Clearing a session does not delete exported files.
 
 ### Photos, files and the clipboard
+
+On iPhone and iPad, the camera is used only when you scan. You can choose an existing file instead. Adding a copy to Photos needs your permission. On Mac, you choose the source and destination in the system file dialogs.
 
 When you choose a photo or file, the app reads your selection. Saving an image to Photos on iPhone or iPad requires permission to add a copy. You can decline and save to Files instead. Review your photo permissions in system settings.
 
@@ -40,15 +44,17 @@ Apple Vision распознаёт текст и находит лица. Apple N
 
 ### Хранение и удаление
 
-Словарь содержит исходные значения, метки и правила. Он хранится в текущем окне до очистки сеанса, замены словаря или закрытия окна. Система может завершить сеанс. По вашему выбору приложение сохраняет словарь в зашифрованном файле с паролем. Разработчик не получает пароль и не может его восстановить.
+Во вкладке «Замены» находятся исходные значения, метки и правила. Они хранятся в текущем окне до очистки сеанса, загрузки других замен или закрытия окна. Система может завершить сеанс. По вашему выбору приложение сохраняет замены в зашифрованном файле с паролем. Разработчик не получает пароль и не может его восстановить.
 
-Чтобы удалить данные сеанса, выберите «Словарь» → «Очистить сеанс» или закройте окно. Для удаления копий и словарей удалите их из выбранной папки или медиатеки, при необходимости также из недавно удалённых. Очистка сеанса не удаляет экспортированные файлы.
+Чтобы удалить данные сеанса, выберите «Замены» → «Очистить сеанс» или закройте окно. Удалите сохранённые копии и файлы замен из выбранной папки или медиатеки, при необходимости также из недавно удалённых. Очистка сеанса не удаляет экспортированные файлы.
 
 ### Фото, файлы и буфер обмена
 
 Приложение читает выбранные вами фотографии и файлы. На iPhone и iPad для добавления копии в «Фото» потребуется разрешение. Можно отказаться и сохранить копию в «Файлы». Права доступа к фотографиям можно изменить в настройках системы.
 
 Скопированный текст, фотографии и сохранённые файлы могут быть доступны другим приложениям или синхронизироваться выбранными вами сервисами, включая iCloud. Проверьте место сохранения и содержимое копии до отправки.
+
+Камера на iPhone и iPad нужна только для сканирования. Можно выбрать готовый файл. Для добавления копии в «Фото» нужно ваше разрешение. На Mac вы сами выбираете файл и место для копии в системных окнах.
 
 ### Контакты и сайт
 
