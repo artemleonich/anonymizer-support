@@ -2,17 +2,23 @@
 
 [English](#english) · [Русский](#русский) · [Support / Поддержка](SUPPORT.md)
 
-[Deutsch](https://artemleonich.github.io/anonymizer-support/de/privacy.html) · [English (UK)](https://artemleonich.github.io/anonymizer-support/en-gb/privacy.html) · [English (US)](https://artemleonich.github.io/anonymizer-support/privacy.html) · [Español (México)](https://artemleonich.github.io/anonymizer-support/es-mx/privacy.html) · [Français](https://artemleonich.github.io/anonymizer-support/fr/privacy.html) · [日本語](https://artemleonich.github.io/anonymizer-support/ja/privacy.html) · [한국어](https://artemleonich.github.io/anonymizer-support/ko/privacy.html) · [Português (Brasil)](https://artemleonich.github.io/anonymizer-support/pt-br/privacy.html) · [Русский](https://artemleonich.github.io/anonymizer-support/ru/privacy.html) · [简体中文](https://artemleonich.github.io/anonymizer-support/zh-hans/privacy.html)
-
 ## English
 
-Effective December 12, 2026. Version 1.0 for iPhone, iPad and Mac.
+Updated December 28, 2026. Version 1.1.1 for iPhone, iPad and Mac.
 
 ### Processing on your device
 
 Anonymizer processes the text, images and documents you choose on your device. The developer does not receive those files. The app has no account, analytics, advertising, tracking, third-party data collection or cloud AI service.
 
 The app uses Apple Vision for text recognition and face detection, and Apple Natural Language for suggestions. It detects regions to cover on the current image. It does not identify people, build face profiles or retain a face database.
+
+Manual PDF markup supports up to 200 pages. Check the copy and its filename before sharing. [Anonymizer on the App Store](https://apps.apple.com/app/id6846394383).
+
+### Website cards
+
+Creating a QR code from a web address happens on your device. The app does not fetch a page when you type or paste a link. If you choose **Load preview**, Apple Link Presentation requests the address and may retrieve images from other hosts. Those sites may receive the full request path and query, your network address and standard request information. Skip this step for private links. Anonymizer does not maintain a link history or send these addresses to the developer.
+
+The URL is visible in the card and is encoded in the QR code. A linked PDF also contains a link. Review the address, cover and title before sharing. The receiving app handles the items you choose to share.
 
 ### Storage and deletion
 
@@ -22,11 +28,9 @@ To remove the session, choose **Replacements → Clear session** or close the wi
 
 ### Photos, files and the clipboard
 
-On iPhone and iPad, the camera is used only when you scan. You can choose an existing file instead. Adding a copy to Photos needs your permission. On Mac, you choose the source and destination in the system file dialogs.
+When you choose a photo or file, the app reads your selection. On iPhone and iPad, document scanning uses the camera only when you choose **Scan document**, and scans stay on your device. Saving an image to Photos on iPhone or iPad requires permission to add a copy. You can decline and save to Files instead. Review your camera and photo permissions in system settings.
 
-When you choose a photo or file, the app reads your selection. Saving an image to Photos on iPhone or iPad requires permission to add a copy. You can decline and save to Files instead. Review your photo permissions in system settings.
-
-Text you copy and files or photos you save may be accessible to other applications or synced by your providers, including iCloud. Check the destination and review each copy before sharing.
+Text and images you copy and files or photos you save may be accessible to other applications or synced by your providers, including iCloud. Check the destination and review each copy before sharing.
 
 ### Contact and website
 
@@ -34,7 +38,7 @@ For privacy questions or to request deletion of a support message, email [potash
 
 ## Русский
 
-Действует с 12 декабря 2026 года. Версия 1.0 для iPhone, iPad и Mac.
+Обновлено 28 декабря 2026 года. Версия 1.1.1 для iPhone, iPad и Mac.
 
 ### Обработка на устройстве
 
@@ -42,20 +46,28 @@ For privacy questions or to request deletion of a support message, email [potash
 
 Apple Vision распознаёт текст и находит лица. Apple Natural Language предлагает варианты замены. Приложение определяет область лица на текущем изображении. Оно не устанавливает личности, не создаёт профили людей и не ведёт базу лиц.
 
+Для ручной разметки можно открыть PDF до 200 страниц. Перед отправкой проверьте копию и имя файла. [Анонимайзер в App Store](https://apps.apple.com/app/id6846394383).
+
+### Карточки сайтов
+
+QR-код создаётся на устройстве. При вводе и вставке ссылки приложение не запрашивает страницу. Если нажать **Загрузить превью**, системная функция Apple Link Presentation обратится по указанному адресу и может загрузить картинки с других сайтов. Сайты могут получить путь и параметры запроса, сетевой адрес и стандартные сведения о запросе. Для приватных ссылок пропустите этот шаг. Анонимайзер не ведёт историю ссылок и не передаёт адреса разработчику.
+
+Адрес виден на карточке и записан в QR-коде. В PDF с активной ссылкой он также доступен по нажатию. Проверьте адрес, обложку и заголовок перед отправкой. Дальнейшая обработка переданных материалов зависит от выбранного приложения.
+
 ### Хранение и удаление
 
-Во вкладке «Замены» находятся исходные значения, метки и правила. Они хранятся в текущем окне до очистки сеанса, загрузки других замен или закрытия окна. Система может завершить сеанс. По вашему выбору приложение сохраняет замены в зашифрованном файле с паролем. Разработчик не получает пароль и не может его восстановить.
+Во вкладке «Метки» находятся исходные значения, метки и правила. Они хранятся в текущем окне до очистки сеанса, открытия другого списка или закрытия окна. Система может завершить сеанс. По вашему выбору приложение сохраняет список меток в зашифрованном файле с паролем. Разработчик не получает пароль и не может его восстановить.
 
-Чтобы удалить данные сеанса, выберите «Замены» → «Очистить сеанс» или закройте окно. Удалите сохранённые копии и файлы замен из выбранной папки или медиатеки, при необходимости также из недавно удалённых. Очистка сеанса не удаляет экспортированные файлы.
+Чтобы удалить данные сеанса, выберите «Метки» → «Очистить сеанс» или закройте окно. Удалите сохранённые копии и файлы со списками меток из выбранной папки или медиатеки, при необходимости также из недавно удалённых. Очистка сеанса не удаляет экспортированные файлы.
 
 ### Фото, файлы и буфер обмена
 
-Приложение читает выбранные вами фотографии и файлы. На iPhone и iPad для добавления копии в «Фото» потребуется разрешение. Можно отказаться и сохранить копию в «Файлы». Права доступа к фотографиям можно изменить в настройках системы.
+Приложение читает выбранные вами фотографии и файлы. На iPhone и iPad сканирование документов использует камеру только при выборе **Сканировать документ**, а сканы обрабатываются на устройстве. Для добавления копии в «Фото» потребуется разрешение — можно отказаться и сохранить копию в «Файлы». Права доступа к камере и фотографиям можно изменить в настройках системы.
 
-Скопированный текст, фотографии и сохранённые файлы могут быть доступны другим приложениям или синхронизироваться выбранными вами сервисами, включая iCloud. Проверьте место сохранения и содержимое копии до отправки.
-
-Камера на iPhone и iPad нужна только для сканирования. Можно выбрать готовый файл. Для добавления копии в «Фото» нужно ваше разрешение. На Mac вы сами выбираете файл и место для копии в системных окнах.
+Скопированные текст и картинки, фотографии и сохранённые файлы могут быть доступны другим приложениям или синхронизироваться выбранными вами сервисами, включая iCloud. Проверьте место сохранения и содержимое копии до отправки.
 
 ### Контакты и сайт
 
 По вопросам конфиденциальности и удаления писем в поддержку пишите на [potash.sapling_67@icloud.com](mailto:potash.sapling_67@icloud.com). Получатель и почтовые сервисы видят адрес отправителя и данные, которые вы отправляете сами. Не прикладывайте личные документы и пароли. Публичные страницы поддержки и конфиденциальности размещены на GitHub. При их посещении действует [политика конфиденциальности GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
+[Deutsch](https://artemleonich.github.io/anonymizer-support/de/privacy.html) · [English (UK)](https://artemleonich.github.io/anonymizer-support/en-gb/privacy.html) · [English (US)](https://artemleonich.github.io/anonymizer-support/privacy.html) · [Español (México)](https://artemleonich.github.io/anonymizer-support/es-mx/privacy.html) · [Français](https://artemleonich.github.io/anonymizer-support/fr/privacy.html) · [日本語](https://artemleonich.github.io/anonymizer-support/ja/privacy.html) · [한국어](https://artemleonich.github.io/anonymizer-support/ko/privacy.html) · [Português (Brasil)](https://artemleonich.github.io/anonymizer-support/pt-br/privacy.html) · [Русский](https://artemleonich.github.io/anonymizer-support/ru/privacy.html) · [简体中文](https://artemleonich.github.io/anonymizer-support/zh-hans/privacy.html)

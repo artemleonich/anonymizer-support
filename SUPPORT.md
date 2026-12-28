@@ -2,9 +2,17 @@
 
 [English](#english) · [Русский](#русский) · [Privacy / Конфиденциальность](PRIVACY.md)
 
-[Deutsch](https://artemleonich.github.io/anonymizer-support/de/support.html) · [English (UK)](https://artemleonich.github.io/anonymizer-support/en-gb/support.html) · [English (US)](https://artemleonich.github.io/anonymizer-support/support.html) · [Español (México)](https://artemleonich.github.io/anonymizer-support/es-mx/support.html) · [Français](https://artemleonich.github.io/anonymizer-support/fr/support.html) · [日本語](https://artemleonich.github.io/anonymizer-support/ja/support.html) · [한국어](https://artemleonich.github.io/anonymizer-support/ko/support.html) · [Português (Brasil)](https://artemleonich.github.io/anonymizer-support/pt-br/support.html) · [Русский](https://artemleonich.github.io/anonymizer-support/ru/support.html) · [简体中文](https://artemleonich.github.io/anonymizer-support/zh-hans/support.html)
-
 ## English
+
+[Anonymizer 1.1.1 on the App Store](https://apps.apple.com/app/id6846394383)
+
+### What can I do while a photo is being read?
+
+Start drawing as soon as the image appears. When recognition finishes, check the suggestions and your marks. For small print, choose **Recognize selected area** and draw around the text. If reading fails, try again or cover the details by hand.
+
+Select a sticker and turn on **Solid mask at original position** to keep the original spot covered when you move it. **Check manually** flags items for you to inspect. Review the exported copy and use a neutral filename.
+
+With **Link and QR**, review the address locally. If a cleaned link is offered, use **Compare links** and check that the destination still works before sharing.
 
 ### Contact support
 
@@ -24,9 +32,15 @@ Tap a sticker, box, mosaic or stroke that you placed. Drag it to move it. Use tw
 
 Let the app finish reading your photo or PDF. **Words** appears when the app has found text with known positions. Choose **Hide** or **Underline**, then tap a word or drag across a phrase. **All text** applies to recognised words on the current page. An underline leaves words readable. Cover anything the scan missed with **Box**. Check your saved copy before sharing it.
 
+### How do I share a website as an image?
+
+Choose **Link and QR** and paste one public web address. The QR code and printed address point to the same page. To add a website title and cover, choose **Load preview** for an HTTPS address. This contacts the site. You can also add your own title and image offline. Check any private parameters in the address. Removing tracking tags is optional and may change how the site behaves.
+
+Choose **Share image** or **Copy image** to send just the card. Recipients can scan the QR code to open the site. **Copy link** copies the address as text. For a tappable link use **PDF with a link** in a compatible viewer, or **Image and link** if the receiving app accepts both items. Follow the chat's rules for sharing websites.
+
 ### How can I make an image of code, text or a screenshot?
 
-Open **Create an image from text** and replace the example with your own code or text. Choose a background and aspect ratio. Tap a line in the preview to highlight it. Check the spelling and remove any private data, keys or passwords. Choose **PNG** to save the image.
+Open **Cards** (Text and code) and replace the example with your own code or text. Choose a background and aspect ratio. Tap a line in the preview to highlight it. Check the spelling and remove any private data, keys or passwords. Choose **PNG** to save the image.
 
 From the photo or PDF editor, choose **Save → Make a card**. You can frame the visible page or use **Read text from copy** to recognise the text again from that image. Compare any code with the original, especially indentation and punctuation.
 
@@ -52,17 +66,29 @@ The app can replace Anna Parker with `[NAME_1]` before you share a document. **R
 2. To use it later, select **Replacements → Save replacements** before closing the window. Use a password of at least eight characters. Save the document separately. There is no password recovery.
 3. Paste the reply with the unchanged labels in **Restore**. If you reopened the app, choose **Replacements → Load replacements**, enter your password and choose the file you saved. Go back to **Restore**. Check all restored values before sharing.
 
+Each document gets its own list. For related documents, turn on **Reuse labels across documents** in **Replacements**. The same name will keep its label.
+
 The same label can refer to different people in different sessions. Load the replacements you saved with this document. Turning off a replacement leaves the value visible in new copies. **Exceptions** skips exact values during automatic detection.
 
 ### A file won't open or a detail was missed
 
-Select up to 100 MB at a time. For manual markup, open a single image or a PDF of up to 30 pages. Try splitting longer files. Review each page, including images, links, comments and formulas. Detection can miss details. Cover them manually.
+Select up to 100 MB at a time. For manual markup, open a single image or a PDF of up to 200 pages. Tap the page counter to jump to a page. Save makes one PDF with all pages. Review marks are optional. Preview the copy before sharing. The camera scanner supports up to 30 pages per scan. Review each page, including images, links, comments and formulas. Detection can miss details. Cover them manually.
 
 ## Русский
 
+[Анонимайзер 1.1.1 в App Store](https://apps.apple.com/app/id6846394383)
+
+### Можно ли начать до окончания распознавания?
+
+Рисуйте, как только появится фотография. После распознавания проверьте подсказки и свои отметки. Для мелкого текста нажмите **Распознать выделенную область** и обведите нужный фрагмент. При ошибке повторите попытку или закройте детали вручную.
+
+Выберите стикер и включите **Плашка на исходном месте**, чтобы при его перемещении закрытая область осталась под плашкой. Подсказка **Проверьте вручную** указывает, на что обратить внимание. Проверьте готовую копию и выберите нейтральное имя файла.
+
+В разделе **Ссылка и QR** можно проверить адрес на устройстве. Если предложен очищенный вариант, нажмите **Сравнить ссылки** и убедитесь, что нужная страница по-прежнему открывается.
+
 ### Связаться с поддержкой
 
-Напишите на [potash.sapling_67@icloud.com](mailto:potash.sapling_67@icloud.com) по-русски или по-английски. Укажите модель устройства, версии системы и приложения и опишите шаги до ошибки. Используйте вымышленный пример. Не присылайте личные документы, фотографии, пароли и файлы замен.
+Напишите на [potash.sapling_67@icloud.com](mailto:potash.sapling_67@icloud.com) по-русски или по-английски. Укажите модель устройства, версии системы и приложения и опишите шаги до ошибки. Используйте вымышленный пример. Не присылайте личные документы, фотографии, пароли и файлы со списками меток.
 
 ### Как скрыть детали на фото?
 
@@ -78,9 +104,15 @@ Select up to 100 MB at a time. For manual markup, open a single image or a PDF o
 
 Дождитесь, пока приложение прочитает фото или PDF. Кнопка **Слова** появится, если удалось определить положение слов. Выберите **Скрыть** или **Подчеркнуть**. Коснитесь слова или проведите по фразе. Кнопка **Весь текст** действует на распознанные слова текущей страницы. Подчёркнутый текст остаётся видимым. Закройте пропуски плашкой и перед отправкой проверьте копию.
 
+### Как отправить сайт картинкой?
+
+Откройте **Ссылка и QR** и вставьте один публичный адрес сайта. На карточке и в QR-коде будет один и тот же адрес. Для сайтов с HTTPS нажмите **Загрузить превью**, чтобы получить заголовок и обложку. При этом приложение обратится к сайту. Свою обложку и заголовок можно добавить без интернета. Проверьте, нет ли в ссылке личных данных. При желании уберите рекламные метки и убедитесь, что адрес по-прежнему ведёт на нужную страницу.
+
+Чтобы отправить только карточку, выберите **Отправить картинку** или **Скопировать картинку**. Получатель сможет открыть сайт по QR-коду. Кнопка **Скопировать ссылку** копирует адрес как текст. Для перехода по нажатию выберите **PDF с активной ссылкой** и откройте его в программе, которая поддерживает ссылки. Режим **Картинка и ссылка** подходит, если чат разрешает ссылки и принимает оба вложения. Соблюдайте правила чата.
+
 ### Как сделать картинку из кода, текста или скриншота?
 
-Откройте **Создать изображение из текста** и замените пример своим кодом или текстом. Выберите фон и пропорции. Коснитесь строки на картинке для подсветки. Проверьте, нет ли в тексте личных данных, паролей и ключей доступа. Нажмите **PNG**, чтобы сохранить картинку.
+Откройте **Карточки** (Текст и код) и замените пример своим кодом или текстом. Выберите фон и пропорции. Коснитесь строки на картинке для подсветки. Проверьте, нет ли в тексте личных данных, паролей и ключей доступа. Нажмите **PNG**, чтобы сохранить картинку.
 
 В редакторе фото или PDF нажмите **Сохранить → Оформить карточку**. Можно добавить фон к видимой странице или нажать **Извлечь текст из копии**. Приложение прочитает текст с обработанного изображения. Если на снимке код, сверьте с оригиналом отступы и знаки препинания.
 
@@ -100,14 +132,18 @@ Select up to 100 MB at a time. For manual markup, open a single image or a PDF o
 
 ### Как восстановить имена и номера?
 
-Перед отправкой договора приложение может заменить имя Анна Петрова на `[NAME_1]`. Во вкладке «Замены» рядом с каждой меткой видно исходное значение. Попробуйте «Скрыть имя» и «Вернуть имя» на вымышленном примере. Если у вас уже есть замены, откройте пример кнопкой со знаком вопроса.
+Перед отправкой договора приложение может заменить имя Анна Петрова на `[NAME_1]`. Во вкладке «Метки» рядом с каждой меткой видно исходное значение. Попробуйте «Скрыть имя» и «Вернуть имя» на вымышленном примере. Если у вас уже есть замены, откройте пример кнопкой со знаком вопроса.
 
-1. Откройте текст или документ, проверьте выделения и нажмите «Результат». Отправьте только текст с метками. Список замен оставьте у себя.
-2. Если хотите восстановить текст позже, до закрытия приложения выберите «Замены» → «Сохранить замены». Придумайте пароль из восьми или более символов. Сохраните документ отдельно. Восстановить забытый пароль нельзя.
-3. Вставьте ответ с неизменёнными метками во вкладку «Восстановить». Если вы открыли приложение заново, выберите «Замены» → «Загрузить замены», введите пароль и выберите сохранённый файл. Вернитесь во вкладку «Восстановить». Проверьте все значения перед отправкой.
+1. Откройте текст или документ, проверьте выделения и нажмите «Результат». Отправьте только текст с метками. Список меток оставьте у себя.
+2. Если хотите восстановить текст позже, до закрытия приложения выберите «Метки» → «Сохранить список». Придумайте пароль из восьми или более символов. Сохраните документ отдельно. Восстановить забытый пароль нельзя.
+3. Вставьте ответ с неизменёнными метками во вкладку «Восстановить». Если вы открыли приложение заново, выберите «Метки» → «Открыть список», введите пароль и выберите сохранённый файл. Вернитесь во вкладку «Восстановить». Проверьте все значения перед отправкой.
 
-В разных сеансах за одной и той же меткой могут стоять разные люди. Используйте замены именно для этого документа. Выключите переключатель замены, чтобы оставить значение видимым в новых копиях. В «Исключениях» можно указать значения, которые автопоиск должен пропустить.
+Для каждого документа создаётся отдельный список. Если обрабатываете несколько связанных текстов, включите «Одни и те же метки в разных документах» во вкладке «Метки». Тогда у одного имени будет одна метка.
+
+В разных сеансах за одной и той же меткой могут стоять разные люди. Открывайте список, который вы сохранили для этого документа. Выключите переключатель рядом с меткой, чтобы оставить значение видимым в новых копиях. В «Исключениях» можно указать значения, которые автопоиск должен пропустить.
 
 ### Файл не открывается или пропущены данные
 
-Выбирайте до 100 МБ за раз. Для ручной разметки открывайте одно изображение или PDF до 30 страниц. Большой документ разделите на части. Проверьте каждую страницу, изображения, ссылки, комментарии и формулы. Закройте пропущенные детали вручную.
+Выбирайте до 100 МБ за раз. Для разметки откройте одно изображение или PDF до 200 страниц. Нажмите на счётчик страниц и введите номер для перехода. В копию PDF войдут все страницы. Отмечать их по одной необязательно. Перед отправкой откройте предпросмотр. Камерой можно снять до 30 страниц за раз. Проверьте каждую страницу, изображения, ссылки, комментарии и формулы. Закройте пропущенные детали вручную.
+
+[Deutsch](https://artemleonich.github.io/anonymizer-support/de/support.html) · [English (UK)](https://artemleonich.github.io/anonymizer-support/en-gb/support.html) · [English (US)](https://artemleonich.github.io/anonymizer-support/support.html) · [Español (México)](https://artemleonich.github.io/anonymizer-support/es-mx/support.html) · [Français](https://artemleonich.github.io/anonymizer-support/fr/support.html) · [日本語](https://artemleonich.github.io/anonymizer-support/ja/support.html) · [한국어](https://artemleonich.github.io/anonymizer-support/ko/support.html) · [Português (Brasil)](https://artemleonich.github.io/anonymizer-support/pt-br/support.html) · [Русский](https://artemleonich.github.io/anonymizer-support/ru/support.html) · [简体中文](https://artemleonich.github.io/anonymizer-support/zh-hans/support.html)
