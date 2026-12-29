@@ -1,8 +1,18 @@
 # Anonymizer — Privacy Policy / Политика конфиденциальности
 
-[English](#english) · [Русский](#русский) · [Support / Поддержка](SUPPORT.md)
+**[Открыть политику на сайте ↗](https://artemleonich.github.io/anonymizer-support/ru/privacy.html)** · **[Open the privacy policy ↗](https://artemleonich.github.io/anonymizer-support/privacy.html)**
+
+[Сайт приложения](https://artemleonich.github.io/anonymizer-support/ru/) · [App website](https://artemleonich.github.io/anonymizer-support/)
+
+[Deutsch](https://artemleonich.github.io/anonymizer-support/de/privacy.html) · [English (UK)](https://artemleonich.github.io/anonymizer-support/en-gb/privacy.html) · [English (US)](https://artemleonich.github.io/anonymizer-support/privacy.html) · [Español (México)](https://artemleonich.github.io/anonymizer-support/es-mx/privacy.html) · [Français](https://artemleonich.github.io/anonymizer-support/fr/privacy.html) · [日本語](https://artemleonich.github.io/anonymizer-support/ja/privacy.html) · [한국어](https://artemleonich.github.io/anonymizer-support/ko/privacy.html) · [Português (Brasil)](https://artemleonich.github.io/anonymizer-support/pt-br/privacy.html) · [Русский](https://artemleonich.github.io/anonymizer-support/ru/privacy.html) · [简体中文](https://artemleonich.github.io/anonymizer-support/zh-hans/privacy.html)
+
+---
+
+[English](#english) · [Русский](#русский) · [Support](https://artemleonich.github.io/anonymizer-support/support.html) · [Поддержка](https://artemleonich.github.io/anonymizer-support/ru/support.html)
 
 ## English
+
+**[Open the privacy policy ↗](https://artemleonich.github.io/anonymizer-support/privacy.html)**
 
 Updated December 28, 2026. Version 1.1.1 for iPhone, iPad and Mac.
 
@@ -38,6 +48,8 @@ For privacy questions or to request deletion of a support message, email [potash
 
 ## Русский
 
+**[Открыть политику на сайте ↗](https://artemleonich.github.io/anonymizer-support/ru/privacy.html)**
+
 Обновлено 28 декабря 2026 года. Версия 1.1.1 для iPhone, iPad и Mac.
 
 ### Обработка на устройстве
@@ -69,5 +81,3 @@ QR-код создаётся на устройстве. При вводе и в�
 ### Контакты и сайт
 
 По вопросам конфиденциальности и удаления писем в поддержку пишите на [potash.sapling_67@icloud.com](mailto:potash.sapling_67@icloud.com). Получатель и почтовые сервисы видят адрес отправителя и данные, которые вы отправляете сами. Не прикладывайте личные документы и пароли. Публичные страницы поддержки и конфиденциальности размещены на GitHub. При их посещении действует [политика конфиденциальности GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
-
-[Deutsch](https://artemleonich.github.io/anonymizer-support/de/privacy.html) · [English (UK)](https://artemleonich.github.io/anonymizer-support/en-gb/privacy.html) · [English (US)](https://artemleonich.github.io/anonymizer-support/privacy.html) · [Español (México)](https://artemleonich.github.io/anonymizer-support/es-mx/privacy.html) · [Français](https://artemleonich.github.io/anonymizer-support/fr/privacy.html) · [日本語](https://artemleonich.github.io/anonymizer-support/ja/privacy.html) · [한국어](https://artemleonich.github.io/anonymizer-support/ko/privacy.html) · [Português (Brasil)](https://artemleonich.github.io/anonymizer-support/pt-br/privacy.html) · [Русский](https://artemleonich.github.io/anonymizer-support/ru/privacy.html) · [简体中文](https://artemleonich.github.io/anonymizer-support/zh-hans/privacy.html)

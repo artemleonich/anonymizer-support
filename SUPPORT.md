@@ -1,10 +1,20 @@
 # Anonymizer — Support / Поддержка
 
-[English](#english) · [Русский](#русский) · [Privacy / Конфиденциальность](PRIVACY.md)
+**[Открыть инструкции на сайте ↗](https://artemleonich.github.io/anonymizer-support/ru/support.html)** · **[Open the help center ↗](https://artemleonich.github.io/anonymizer-support/support.html)**
+
+[Сайт приложения](https://artemleonich.github.io/anonymizer-support/ru/) · [App website](https://artemleonich.github.io/anonymizer-support/)
+
+[Deutsch](https://artemleonich.github.io/anonymizer-support/de/support.html) · [English (UK)](https://artemleonich.github.io/anonymizer-support/en-gb/support.html) · [English (US)](https://artemleonich.github.io/anonymizer-support/support.html) · [Español (México)](https://artemleonich.github.io/anonymizer-support/es-mx/support.html) · [Français](https://artemleonich.github.io/anonymizer-support/fr/support.html) · [日本語](https://artemleonich.github.io/anonymizer-support/ja/support.html) · [한국어](https://artemleonich.github.io/anonymizer-support/ko/support.html) · [Português (Brasil)](https://artemleonich.github.io/anonymizer-support/pt-br/support.html) · [Русский](https://artemleonich.github.io/anonymizer-support/ru/support.html) · [简体中文](https://artemleonich.github.io/anonymizer-support/zh-hans/support.html)
+
+---
+
+[English](#english) · [Русский](#русский) · [Privacy policy](https://artemleonich.github.io/anonymizer-support/privacy.html) · [Конфиденциальность](https://artemleonich.github.io/anonymizer-support/ru/privacy.html)
 
 ## English
 
-[Anonymizer 1.1.1 on the App Store](https://apps.apple.com/app/id6846394383)
+**[Open the help center ↗](https://artemleonich.github.io/anonymizer-support/support.html)**
+
+[Anonymizer on the App Store](https://apps.apple.com/app/id6846394383)
 
 ### What can I do while a photo is being read?
 
@@ -76,7 +86,9 @@ Select up to 100 MB at a time. For manual markup, open a single image or a PDF o
 
 ## Русский
 
-[Анонимайзер 1.1.1 в App Store](https://apps.apple.com/app/id6846394383)
+**[Открыть инструкции на сайте ↗](https://artemleonich.github.io/anonymizer-support/ru/support.html)**
+
+[Анонимайзер в App Store](https://apps.apple.com/app/id6846394383)
 
 ### Можно ли начать до окончания распознавания?
 
@@ -145,5 +157,3 @@ Select up to 100 MB at a time. For manual markup, open a single image or a PDF o
 ### Файл не открывается или пропущены данные
 
 Выбирайте до 100 МБ за раз. Для разметки откройте одно изображение или PDF до 200 страниц. Нажмите на счётчик страниц и введите номер для перехода. В копию PDF войдут все страницы. Отмечать их по одной необязательно. Перед отправкой откройте предпросмотр. Камерой можно снять до 30 страниц за раз. Проверьте каждую страницу, изображения, ссылки, комментарии и формулы. Закройте пропущенные детали вручную.
-
-[Deutsch](https://artemleonich.github.io/anonymizer-support/de/support.html) · [English (UK)](https://artemleonich.github.io/anonymizer-support/en-gb/support.html) · [English (US)](https://artemleonich.github.io/anonymizer-support/support.html) · [Español (México)](https://artemleonich.github.io/anonymizer-support/es-mx/support.html) · [Français](https://artemleonich.github.io/anonymizer-support/fr/support.html) · [日本語](https://artemleonich.github.io/anonymizer-support/ja/support.html) · [한국어](https://artemleonich.github.io/anonymizer-support/ko/support.html) · [Português (Brasil)](https://artemleonich.github.io/anonymizer-support/pt-br/support.html) · [Русский](https://artemleonich.github.io/anonymizer-support/ru/support.html) · [简体中文](https://artemleonich.github.io/anonymizer-support/zh-hans/support.html)
