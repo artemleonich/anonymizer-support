@@ -1,0 +1,35 @@
+# Anonymizer (Анонимайзер)
+
+> Cover a face in a photo, a number in a PDF or a name in a message. Anonymizer works on your device and saves a separate copy.
+
+For people sharing screenshots, documents or messages with colleagues or an AI chat.
+
+Artem Leonov · iOS 18+, iPadOS 18+, macOS 15+ · Free · No ads · No sign-up.
+
+This site shows features of test build 1.1.1 (18). Some steps may differ in the store version. Recognition varies with language, image quality and device. The app does not translate text.
+
+Text and files are processed on your device. You choose what to send to a chat. The clipboard and folders may sync through iCloud. Cards and QR codes are made on your device. Only Load preview contacts the site and its image hosts. They may see your IP address and the requested URL. The complete link is visible on the card.
+
+## App and support
+
+- [Anonymizer and common questions](https://artemleonich.github.io/anonymizer-support/)
+- [App Store · current price and compatibility](https://apps.apple.com/app/id6846394383)
+- [Help · Word, Excel and PDF limits](https://artemleonich.github.io/anonymizer-support/support.html)
+- [Privacy](https://artemleonich.github.io/anonymizer-support/privacy.html)
+
+## Practical guides
+
+- [How to redact text before using ChatGPT](https://artemleonich.github.io/anonymizer-support/text-for-ai.html) — Replace personal details with labels. You can restore the values in a reply if the labels stay intact and you keep the matching list.
+- [How to cover private details in a screenshot and save a PNG](https://artemleonich.github.io/anonymizer-support/screenshot.html) — Cover the entire line with a solid box and share only the checked PNG copy.
+- [How to redact repeated details in a multipage PDF](https://artemleonich.github.io/anonymizer-support/redact-pdf.html) — Mark up the PDF and save a separate copy. Each page becomes an image and the original text is no longer selectable.
+
+## Other languages
+
+- [Deutsch](https://artemleonich.github.io/anonymizer-support/de/)
+- [Español (México)](https://artemleonich.github.io/anonymizer-support/es-mx/)
+- [Français](https://artemleonich.github.io/anonymizer-support/fr/)
+- [日本語](https://artemleonich.github.io/anonymizer-support/ja/)
+- [한국어](https://artemleonich.github.io/anonymizer-support/ko/)
+- [Português (Brasil)](https://artemleonich.github.io/anonymizer-support/pt-br/)
+- [Русский](https://artemleonich.github.io/anonymizer-support/ru/)
+- [简体中文](https://artemleonich.github.io/anonymizer-support/zh-hans/)

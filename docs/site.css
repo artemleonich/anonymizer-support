@@ -277,3 +277,24 @@ fieldset input:checked+label { color:#201834; background:#ede7ff }
 .hero .gallery-note { margin-top:14px }
 .preview-note { padding-top:20px; font-size:.93rem; color:#ddd1f7 }
 @media (max-width:440px) { .pdf-pages { grid-template-columns:1fr } }
+
+/* Support topics and the local spreadsheet check. No scripts or remote assets. */
+.article .topics { display:flex; gap:8px; flex-wrap:wrap; margin:22px 0 32px }
+.article .topics a { display:inline-flex; align-items:center; min-height:44px; padding:6px 14px; color:#e5d9ff; background:#1d192e; border:1px solid #c3a8ff47; border-radius:14px; text-decoration:none; line-height:1.4; font-size:.95rem }
+.article .topics a:hover,.article .topics a:focus-visible { background:#33244e; border-color:var(--accent) }
+.article .format { border-inline-start:2px solid #b99af5; padding-inline-start:16px }
+.article .format strong { color:var(--ink); margin-inline-end:.45em }
+#long-pdf strong { display:block; margin-bottom:4px }
+.article .sample { margin:24px 0; border:1px solid #c3a8ff45; border-radius:18px; padding:clamp(14px,3vw,24px); background:linear-gradient(130deg,#211936,#161421 85%) }
+.article .sample figcaption { font-size:1rem; color:var(--ink); margin:0 0 14px; line-height:1.55 }
+.sample table { width:100%; table-layout:fixed; border-collapse:collapse; text-align:start; font-size:.97rem; font-variant-numeric:tabular-nums }
+.sample th,.sample td { border-top:1px solid #c3a8ff40; padding:10px 5px; line-height:1.5; text-align:start }
+.sample th { color:#e0d1ff; font-weight:620 }
+.sample th:first-child { width:15% }
+.sample th:nth-child(2) { width:35% }
+.sample code { font:inherit; font-family:ui-monospace,monospace; font-size:.95em }
+.sample td.changed { color:#ede3ff; font-weight:700; background-color:#a66aff22; padding-inline-start:8px }
+.article .sample p { font-size:.92rem; color:var(--accent); margin:0 0 8px }
+.faq .file-example { display:inline-flex; min-height:44px; align-items:center; color:var(--accent); margin-top:6px }
+.faq details[open] summary + p { padding-top:10px }
+@media (max-width:390px) { .sample table { font-size:.87rem } .sample th,.sample td { padding:9px 2px } }
