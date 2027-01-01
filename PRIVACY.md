@@ -14,7 +14,7 @@
 
 **[Open the privacy policy ↗](https://artemleonich.github.io/anonymizer-support/privacy.html)**
 
-Updated December 28, 2026. Version 1.1.1 for iPhone, iPad and Mac.
+Updated January 1, 2027. Version 1.1.1 for iPhone, iPad and Mac.
 
 ### Processing on your device
 
@@ -46,11 +46,13 @@ Text and images you copy and files or photos you save may be accessible to other
 
 For privacy questions or to request deletion of a support message, email [potash.sapling_67@icloud.com](mailto:potash.sapling_67@icloud.com). Your email address and the information you send are visible to the recipient and the email services involved. Please leave out personal documents and passwords. The public help and privacy pages are hosted on GitHub. Visiting them is subject to the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
+This website uses Umami without cookies to measure visits, referring domains and clicks on App Store links. The app sends no data to Umami. [Website analytics](https://artemleonich.github.io/anonymizer-support/privacy.html#site-analytics).
+
 ## Русский
 
 **[Открыть политику на сайте ↗](https://artemleonich.github.io/anonymizer-support/ru/privacy.html)**
 
-Обновлено 28 декабря 2026 года. Версия 1.1.1 для iPhone, iPad и Mac.
+Обновлено 1 января 2027 года. Версия 1.1.1 для iPhone, iPad и Mac.
 
 ### Обработка на устройстве
 
@@ -81,3 +83,5 @@ QR-код создаётся на устройстве. При вводе и в�
 ### Контакты и сайт
 
 По вопросам конфиденциальности и удаления писем в поддержку пишите на [potash.sapling_67@icloud.com](mailto:potash.sapling_67@icloud.com). Получатель и почтовые сервисы видят адрес отправителя и данные, которые вы отправляете сами. Не прикладывайте личные документы и пароли. Публичные страницы поддержки и конфиденциальности размещены на GitHub. При их посещении действует [политика конфиденциальности GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
+На сайте мы используем Umami без файлов cookie. Сервис считает посещения и нажатия на ссылки App Store, показывает страны и сайты, откуда приходят посетители. Приложение не отправляет данные в Umami. [Статистика сайта](https://artemleonich.github.io/anonymizer-support/ru/privacy.html#site-analytics).
